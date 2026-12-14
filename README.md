@@ -81,6 +81,49 @@ Glossary.md             spellings that handwriting recognition gets wrong
 skills/hybrid-journal/  the Claude skill
 ```
 
+### Day files: flat or by month
+
+The example vault keeps every day of the year in one folder. If 365 files in a folder is too many, set `Day files: by month` in [`Templates/Cheatsheet.md`](Templates/Cheatsheet.md) and the skill puts Stream and Logship days into month folders, creating each month's folder when it writes the month's first day. Stream folders such as `Insights/` stay flat either way.
+
+`flat` (default):
+
+```
+Journal/
+├── 2026 Logship/
+│   ├── 2026-11-30.md
+│   ├── 2026-12-01.md
+│   └── 2026-12-14.md
+├── Stream/
+│   ├── 2026-11-30.md
+│   ├── 2026-12-01.md
+│   └── 2026-12-14.md
+└── Insights/
+    └── 2026-12-01.md
+```
+
+`by month`:
+
+```
+Journal/
+├── 2026 Logship/
+│   ├── 11 November/
+│   │   └── 2026-11-30.md
+│   └── 12 December/
+│       ├── 2026-12-01.md
+│       └── 2026-12-14.md
+├── Stream/
+│   └── 2026/
+│       ├── 11 November/
+│       │   └── 2026-11-30.md
+│       └── 12 December/
+│           ├── 2026-12-01.md
+│           └── 2026-12-14.md
+└── Insights/
+    └── 2026-12-01.md
+```
+
+Links then carry the month folder too: `[[Stream/2026/12 December/2026-12-04|4 Dec]]`. Details are in [`references/formats.md`](skills/hybrid-journal/references/formats.md#day-file-layout).
+
 Good files to open first:
 
 - [`Stream/2026-12-04.md`](Stream/2026-12-04.md) — a full day: handwritten and typed sections, tags, an echo, a footnote, a collapsed block, a cut-out drawing, a page kept as an image.

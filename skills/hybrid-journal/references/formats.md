@@ -8,8 +8,8 @@ Link text for a day is its full heading (`Friday, 4 December 2026`); inside smal
 
 ```
 Inbox/                  photos of handwritten pages, waiting
-Stream/                 YYYY-MM-DD.md — the full flow of the day, typed or transcribed
-2026 Logship/           YYYY-MM-DD.md — the day log; a new folder each year
+Stream/                 YYYY-MM-DD.md — the full flow of the day, typed or transcribed (flat layout, see below)
+2026 Logship/           YYYY-MM-DD.md — the day log; a new folder each year (flat layout, see below)
 Insights/               YYYY-MM-DD.md — extracts tagged #insight
 Insights/Reviews/       YYYY-Www.md — weekly insight reviews
 Work/                   YYYY-MM-DD.md — extracts tagged #work
@@ -23,6 +23,63 @@ Files/YYYY-MM-DD/       images: cut-out drawings, kept page photos
 Templates/              Stream.md, Habits.md, Cheatsheet.md
 Glossary.md             spellings for handwriting recognition
 ```
+
+## Day-file layout
+
+The Cheatsheet setting `Day files:` decides where day files live. Both layouts hold the same files; only the folders differ. If the Cheatsheet does not say, use `flat`.
+
+`flat` (default) — every day of the year in one folder:
+
+```
+Journal/
+├── 2026 Logship/
+│   ├── 2026-11-30.md
+│   ├── 2026-12-01.md
+│   └── 2026-12-14.md
+├── Stream/
+│   ├── 2026-11-30.md
+│   ├── 2026-12-01.md
+│   └── 2026-12-14.md
+└── Insights/
+    └── 2026-12-01.md
+```
+
+`by month` — days grouped into month folders, so a year is 12 folders instead of 365 files:
+
+```
+Journal/
+├── 2026 Logship/
+│   ├── 11 November/
+│   │   └── 2026-11-30.md
+│   └── 12 December/
+│       ├── 2026-12-01.md
+│       └── 2026-12-14.md
+├── Stream/
+│   └── 2026/
+│       ├── 11 November/
+│       │   └── 2026-11-30.md
+│       └── 12 December/
+│           ├── 2026-12-01.md
+│           └── 2026-12-14.md
+└── Insights/
+    └── 2026-12-01.md
+```
+
+To switch it on, set this line in the Cheatsheet settings:
+
+```
+- Day files: by month
+```
+
+Notes:
+
+- Month folders are named `01 January` … `12 December`, so they sort in calendar order.
+- `Stream/` gets a year level (`Stream/2026/`) because, unlike `2026 Logship/`, its name carries no year.
+- Stream folders (`Insights/`, `Work/`, the children's diaries…), `5 Year/` and `Files/` stay flat in both layouts: stream folders hold only the days that have an extract.
+- Links carry the full path as the file lies: `[[Stream/2026/12 December/2026-12-04|4 Dec]]`.
+- In Obsidian, the Daily notes core plugin can create the month folders itself: set its date format to `YYYY/MM MMMM/YYYY-MM-DD` (month names follow the app's language).
+
+The examples below use the flat layout.
 
 ## Stream day — `Stream/YYYY-MM-DD.md`
 

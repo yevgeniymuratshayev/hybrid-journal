@@ -24,6 +24,7 @@ To add a stream: pick a free letter, add a row here, create the folder.
 
 - Processed page photos: **delete** (the paper page is the original). Exceptions: poems, and pages whose look carries the meaning.
 - Main ink: **black**. Any other colour is recorded in `ink:`.
+- Day files: **flat** (`flat` or `by month`). Flat keeps every day in one folder, `Stream/2026-12-14.md`; by month puts them in month folders, `Stream/2026/12 December/2026-12-14.md` and `2026 Logship/12 December/2026-12-14.md`.
 - Week starts on **Monday**. Weekly insight review is written on **Sunday**.
 
 ## Native formatting only

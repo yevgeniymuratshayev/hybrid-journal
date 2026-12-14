@@ -18,7 +18,7 @@ Before any task, read these two files in the vault. They override the defaults i
 
 If either file is missing, ask the user whether to create it from the defaults in [references/formats.md](references/formats.md).
 
-Folder names below (`Stream/`, `2026 Logship/`, `Insights/`…) are the defaults from the example vault. Use whatever the Cheatsheet says.
+Folder names below (`Stream/`, `2026 Logship/`, `Insights/`…) are the defaults from the example vault. Use whatever the Cheatsheet says. The same goes for the layout of day files: paths such as `Stream/YYYY-MM-DD.md` are the flat default, but a vault may keep days in year and month subfolders (for example `2026 Logship/12 December/2026-12-14.md` or `Stream/2026/12 December/2026-12-14.md`). Follow the layout the Cheatsheet describes, create a missing month folder when you write the first day of a month, and when you search, link or count days, walk the subfolders rather than listing one directory.
 
 ## Principles
 
@@ -39,7 +39,7 @@ The main job. Follow [references/digitization.md](references/digitization.md) st
 
 ### File digital entries
 
-When the user has typed into `Stream/YYYY-MM-DD.md` (or dictates an entry to you):
+When the user has typed into the day's Stream note (`Stream/YYYY-MM-DD.md`, or its month folder if the Cheatsheet says so), or dictates an entry to you:
 
 - Create the day note from `Templates/Stream.md` if it does not exist. If it exists, append; never overwrite.
 - Copy each tagged paragraph into its stream folder, as in step 6 of the digitization reference.

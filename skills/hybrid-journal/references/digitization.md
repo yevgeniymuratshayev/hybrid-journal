@@ -55,8 +55,9 @@ A sketch on its own sheet (a sketchbook page, not a journal page) is not cut: mo
 
 Formats are in [formats.md](formats.md).
 
-- Planner page → `2026 Logship/YYYY-MM-DD.md`.
-- Free writing → `Stream/YYYY-MM-DD.md`.
+- Planner page → the Logship day file (`2026 Logship/YYYY-MM-DD.md`, or `2026 Logship/MM Month/YYYY-MM-DD.md` when the Cheatsheet sets `Day files: by month`).
+- Free writing → the Stream day file, in the same layout (`Stream/YYYY/MM Month/YYYY-MM-DD.md` by month).
+- Writing the first day of a month in the by-month layout: create the month folder first (`01 January` … `12 December`).
 - If the file exists, append a new section; do not overwrite and do not reorder what is there. Merge new tags into the frontmatter and extend `notebook:` and `ink:`.
 - Start each section with a small source line: `<small>Handwritten, Rhodia, pp. 14–20 (morning)</small>`.
 - Later parts of the same day get their own heading (`## Day`, `## Evening`) when the page marks the break.
